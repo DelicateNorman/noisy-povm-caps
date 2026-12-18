@@ -1,0 +1,9 @@
+# Finite obstructions
+
+In fact a strict failure of (2) rules out joint measurement of some **finite list** of rotated copies of $E$. The continuous integrand $\max_i\mathrm{tr}(UH_iU^*\xi)$ on the compact product of the unitary group and state space admits a finite weighted quadrature with error uniform in $\xi$, by partitioning the group into small-diameter Borel cells. Use error less than the gap divided by $d$. A joint POVM for just these rotations would satisfy the previous page's bound averaged with those weights, a contradiction. This also proves equivalence with compatibility of every finite menu.
+
+For fixed $d,p$ the constraints (2) are closed in $\eta$ and include zero. Independent thinning simulates every smaller efficiency, so the maximum in the definition exists.
+
+If universality fails at any efficiency, fix one offending list $H$ and maximize $V$ over POVMs with that many live outcomes. A maximizer exists by compactness. If more than $d^2$ nonzero effects occur, they are linearly dependent over the reals. Take a real nonzero dependence $\sum_i c_i E_i=0$ among those effects. Rescaling them by $1+t c_i$ keeps a POVM for small $t$ of either sign, so the linear objective must be constant on the segment. Continue to the first zero factor. Remove zero outcomes and their tests; this cannot increase the right side. Repeating leaves at most $d^2$ live outcomes with strict separation.
+
+For any proposed certificate one can thus use just a single finite POVM. Its failure against (2) is an obstruction to the **whole family**, not incompatibility of a single measurement considered alone. This reduction is related to the support-function method in [Zhang, Eqs. (3)–(9)](https://arxiv.org/abs/2607.27757); here we keep the loss label in the pointwise maximum even when all live tests are negative.

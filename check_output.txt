@@ -1,0 +1,17 @@
+python3 -IB verify.py --control 3/4 control.json
+CONTROL ONLY 3/32 1/12 gap 1/96
+
+python3 -IB verify.py --control 2/3 control.json
+REJECT: no strict separation
+
+python3 -IB verify.py control.json
+REJECT: no strict separation
+
+python3 -IB audit.py
+direct tensor entries 935
+two positive controls: 3/32 > 1/12; both rejected at target and at equality
+additional rejected cases 15
+
+python3 -IB moments.py
+matrix unit moments 176
+strict high-visibility comparisons 570
